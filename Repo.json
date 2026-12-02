@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "identifier": "com.test.3105",
-  "name": "Test Repository",
-  "description": "Nguồn chính thức cho hệ thống repository của Web.",
-  "accentColor": "#01c7fc",
+  "name": "test Repository",
+  "description": "Nguồn chính thức cho hệ thống test của web.",
+  "accentColor": "#8b7bff",
   "icon": "assets/IMG_0265.jpeg",
   "packages": [
     {
-      "identifier": "ios-wall",
+      "identifier": "ios-18-wallpaper",
       "kind": "wallpaper",
       "name": "iOS 18 Wallpaper",
       "author": "LSNguyen",
@@ -18,7 +18,7 @@
       "icon": "assets/IMG_0169.png",
       "download": "package/18_iosred.tendies",
       "sha256": "bc108ad5fd87ff4e4804f573d5829814ba1f7dfe6063fe679777796a4babcf20",
-      "publishedAt": "2026-12-03T10:00:00Z",
+      "publishedAt": "2026-12-02T10:00:00Z",
       "size": 257035,
       "tags": [
         "Apple",
@@ -41,8 +41,8 @@
           "maximum": "27.3",
           "builds": [
             "24B156",
-            "24A5390f",
-            "24A446"
+            "24A446",
+            "24A5390f"
           ]
         }
       ],
@@ -50,4 +50,4 @@
       "isPrivate": false
     }
   ]
-},
+}
