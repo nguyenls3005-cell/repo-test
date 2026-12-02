@@ -8,7 +8,7 @@
   "packages": [
     {
       "identifier": "ios-18-wall",
-      "kind": "Wallpaper",
+      "kind": "wallpaper",
       "name": "iOS 18",
       "author": "lsnguyen",
       "version": "1.0.0",
