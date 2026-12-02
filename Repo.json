@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "identifier": "com.yangjiii.3105",
-  "name": "3105 Repository",
-  "description": "Nguồn chính thức cho hệ thống repository của 3105.",
+  "identifier": "com.test.3105",
+  "name": "test Repository",
+  "description": "Nguồn chính thức cho hệ thống test của web.",
   "accentColor": "#8b7bff",
   "icon": "assets/IMG_0265.jpeg",,
   "packages": [
