@@ -1,55 +1,53 @@
 {
   "schemaVersion": 1,
-  "identifier": "com.lsnguyen.3105",
-  "name": "3105 test",
-  "description": "test cho web",
-  "accentColor": "#00a1d8",
-  "icon": "assets/IMG_0265.jpeg",
+  "identifier": "com.yangjiii.3105",
+  "name": "3105 Repository",
+  "description": "Nguồn chính thức cho hệ thống repository của 3105.",
+  "accentColor": "#8b7bff",
+  "icon": "assets/IMG_0265.jpeg",,
   "packages": [
-    {
-      "identifier": "ios-18-wall",
-      "kind": "wallpaper",
-      "name": "iOS 18",
-      "author": "lsnguyen",
-      "version": "1.0.0",
-      "summary": "hình nền ios 18",
-      "description": "ios 18 wall",
-      "category": "Test",
-      "tags": [
-        "Test",
-        "iOS"
-      ],
-      "icon": "assets/IMG_0169.png",
-      "screenshots": [
-        "assets/IMG_0169.png"
-      ],
-      "publishedAt": "2026-12-31T10:00:00Z",
-      "download": "package/18_iosred.tendies",
-      "sha256": "bc108ad5fd87ff4e4804f573d5829814ba1f7dfe6063fe679777796a4babcf20",
-      "size": 257035,
-      "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "17.7"
-        },
-        {
-          "minimum": "18.0",
-          "maximum": "18.7.10"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.7"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.3",
-          "builds": [
-            "24C5037i"
-          ]
-        }
-      ],
-      "featured": false,
-      "isPrivate": false
-    }
+  {
+    "identifier": "ios-18-wallpaper",
+    "kind": "wallpaper",
+    "name": "iOS 18 Wallpaper",
+    "author": "LSNguyen",
+    "version": "1.0.0",
+    "summary": "iOS 18 Wallpaper for iPhone",
+    "description": "iOS 18",
+    "category": "Apple",
+    "icon": "assets/IMG_0169.png",
+    "download": "package/18_iosred.tendies",
+    "sha256": "bc108ad5fd87ff4e4804f573d5829814ba1f7dfe6063fe679777796a4babcf20",
+    "publishedAt": "2026-12-02T10:00:00Z",
+    "size": 257035,
+    "tags": [
+      "Apple",
+      "Wallpaper"
+    ],
+    "screenshots": [
+      "assets/IMG_0169.png"
+    ],
+    "supportedOS": [
+      {
+        "minimum": "17.0",
+        "maximum": "18.7.10"
+      },
+      {
+        "minimum": "26.0",
+        "maximum": "26.7"
+      },
+      {
+        "minimum": "27.0",
+        "maximum": "27.3",
+        "builds": [
+          "24B156",
+          "24A446",
+          "24A5390f"
+        ]
+      }
+    ],
+    "featured": false,
+    "isPrivate": false
+  }
   ]
 }
