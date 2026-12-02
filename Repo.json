@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "identifier": "com.test.3105",
+  "name": "test",
+  "description": "test repo",
+  "accentColor": "#feb43f",
+  "icon": "https://raw.githubusercontent.com/nguyenls3005-cell/LSNguyen-repo/refs/heads/main/assets/IMG_0053.jpeg",
+  "packages": [
+    {
+      "identifier": "ios18.wallpaper",
+      "kind": "Wallpaper",
+      "name": "iOS 18",
+      "author": "LSNguyen",
+      "version": "1.0.0",
+      "summary": "test",
+      "description": "test cho web",
+      "category": "Apple",
+      "icon": "assets/IMG_0169.png",
+      "download": "package/18_iosred.tendies",
+      "tags": [
+        "Apple",
+        "iOS"
+      ],
+      "screenshots": [
+        "assets/IMG_0169.png"
+      ],
+      "sha256": "bc108ad5fd87ff4e4804f573d5829814ba1f7dfe6063fe679777796a4babcf20",
+      "size": "257035",
+      "date": "2026-12-01",
+      "supportedOS": [
+        {
+          "minimum": "17.0",
+          "maximum": "17.7"
+        },
+        {
+          "minimum": "18.0",
+          "maximum": "18.7.10"
+        },
+        {
+          "minimum": "26.0",
+          "maximum": "26.7"
+        },
+        {
+          "minimum": "27.0",
+          "maximum": "27.3",
+          "builds": [
+            "24B156"
+          ]
+        }
+      ],
+      "featured": false,
+      "isPrivate": false
+    }
+  ]
+}
