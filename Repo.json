@@ -1,28 +1,29 @@
 {
   "schemaVersion": 1,
   "identifier": "com.lsnguyen.3105",
-  "name": "3105 ta",
-  "description": "oke",
-  "accentColor": "#ca9ee6",
-  "icon": "assets/repository-icon.png",
+  "name": "3105 test",
+  "description": "test cho web",
+  "accentColor": "#00a1d8",
+  "icon": "assets/IMG_0265.jpeg",
   "packages": [
     {
-      "identifier": "y",
-      "kind": "d",
-      "name": "d",
-      "author": "d",
+      "identifier": "ios-18-wall",
+      "kind": "Wallpaper",
+      "name": "iOS 18",
+      "author": "lsnguyen",
       "version": "1.0.0",
-      "summary": "d",
-      "description": "d",
-      "category": "d",
+      "summary": "hình nền ios 18",
+      "description": "ios 18 wall",
+      "category": "Test",
       "tags": [
-        "d"
+        "Test",
+        "iOS"
       ],
-      "icon": "d",
+      "icon": "assets/IMG_0169.png",
       "screenshots": [
-        "d"
+        "assets/IMG_0169.png"
       ],
-      "publishedAt": "2026-12-02T10:00:00Z",
+      "publishedAt": "2026-12-31T10:00:00Z",
       "download": "package/18_iosred.tendies",
       "sha256": "bc108ad5fd87ff4e4804f573d5829814ba1f7dfe6063fe679777796a4babcf20",
       "size": 257035,
